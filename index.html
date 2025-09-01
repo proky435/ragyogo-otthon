@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ragyogó Otthon - Professzionális Takarítás</title>
+    <!-- Egyedi stíluslap -->
+    <link rel="stylesheet" href="css.css">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Header és Navigáció -->
+    <header class="main-header">
+        <div class="container">
+            <a href="#" class="logo">Ragyogó Otthon</a>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="#bemutatkozas">Bemutatkozás</a></li>
+                    <li><a href="#szolgaltatasok">Szolgáltatások</a></li>
+                    <li><a href="#arak">Árak</a></li>
+                    <li><a href="#kapcsolat" class="btn btn-primary">Ajánlatkérés</a></li>
+                </ul>
+            </nav>
+            <button id="menu-button" class="menu-toggle">
+                <!-- Hamburger Ikon -->
+                <svg viewBox="0 0 100 80" width="30" height="30">
+                  <rect width="100" height="10" rx="8"></rect>
+                  <rect y="30" width="100" height="10" rx="8"></rect>
+                  <rect y="60" width="100" height="10" rx="8"></rect>
+                </svg>
+            </button>
+        </div>
+    </header>
+
+    <!-- Mobil menü (alapból rejtett) -->
+    <div id="mobile-menu" class="mobile-nav-container">
+        <nav class="mobile-nav">
+            <a href="#bemutatkozas">Bemutatkozás</a>
+            <a href="#szolgaltatasok">Szolgáltatások</a>
+            <a href="#arak">Árak</a>
+            <a href="#kapcsolat" class="btn btn-primary">Ajánlatkérés</a>
+        </nav>
+    </div>
+
+    <main>
+        <!-- Hero Szekció -->
+        <section class="hero-section">
+            <div class="container hero-content">
+                <h1>Professzionális takarítás, személyes törődéssel.</h1>
+                <p>Megbízható és alapos takarítási szolgáltatások otthonok és irodák számára. Legyen az Ön környezete is ragyogóan tiszta!</p>
+                <a href="#kapcsolat" class="btn btn-large">Ingyenes Ajánlatkérés</a>
+            </div>
+        </section>
+
+        <!-- Bemutatkozás Szekció -->
+        <section id="bemutatkozas" class="section">
+            <div class="container grid-2-cols">
+                <div class="about-image">
+                    <img src="https://placehold.co/600x400/e2e8f0/334155?text=Kovács+Anna" alt="A cég alapítója">
+                </div>
+                <div class="about-text">
+                    <h2>Üdvözlöm, Kovács Anna vagyok!</h2>
+                    <p>Vállalkozásomat azzal a céllal indítottam, hogy magas minőségű, megbízható takarítási szolgáltatást nyújtsak, amelyre ügyfeleim mindig számíthatnak. Több éves tapasztalattal a hátam mögött pontosan tudom, hogy a tisztaság nem csak esztétikai kérdés, hanem a nyugodt és egészséges környezet alapja is.</p>
+                    <p>Munkám során a legapróbb részletekre is odafigyelek, és kizárólag professzionális, környezetbarát tisztítószereket használok. Számomra a legfontosabb az Ön elégedettsége, ezért minden megbízást személyre szabottan, az egyedi igényekhez igazítva végzek el.</p>
+                    <p class="highlight">Bízza rám otthona vagy irodája tisztaságát, és élvezze a makulátlan végeredményt!</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Szolgáltatások Szekció -->
+        <section id="szolgaltatasok" class="section bg-light">
+            <div class="container text-center">
+                <h2>Szolgáltatásaink</h2>
+                <p class="section-subtitle">Legyen szó rendszeres takarításról vagy egyedi megbízásról, minden igényre van megoldásunk.</p>
+                <div class="services-grid">
+                    <!-- Szolgáltatás kártya 1 -->
+                    <div class="card service-card">
+                        <div class="service-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2l-7 7-7-7m14 0v10a1 1 0 01-1 1h-3"></path></svg>
+                        </div>
+                        <h3>Lakás takarítás</h3>
+                        <p>Rendszeres vagy alkalmi takarítás, hogy otthona mindig tiszta és barátságos legyen.</p>
+                    </div>
+                    <!-- Szolgáltatás kártya 2 -->
+                    <div class="card service-card">
+                         <div class="service-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"></path></svg>
+                        </div>
+                        <h3>Irodatakarítás</h3>
+                        <p>Tiszta és higiénikus munkakörnyezet a maximális produktivitásért.</p>
+                    </div>
+                    <!-- Szolgáltatás kártya 3 -->
+                    <div class="card service-card">
+                        <div class="service-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z"></path></svg>
+                        </div>
+                        <h3>Nagytakarítás</h3>
+                        <p>Mindenre kiterjedő, alapos tisztítás ünnepek előtt vagy költözéskor.</p>
+                    </div>
+                    <!-- Szolgáltatás kártya 4 -->
+                    <div class="card service-card">
+                        <div class="service-icon">
+                           <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 19v-7L12 5l8 7v7h-5v-4h-6v4H4z"></path></svg>
+                        </div>
+                        <h3>Felújítás utáni</h3>
+                        <p>Eltüntetjük az építkezés porát és piszkát, hogy Ön beköltözhessen.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Árak Szekció -->
+        <section id="arak" class="section">
+            <div class="container text-center">
+                <h2>Áraink</h2>
+                <p class="section-subtitle">Átlátható árazás, rejtett költségek nélkül. Válassza az Önnek megfelelő csomagot!</p>
+                <div class="pricing-grid">
+                    <!-- Ár kártya 1 -->
+                    <div class="card pricing-card">
+                        <h3>Alap</h3>
+                        <p class="price">5.000 <span>Ft/óra</span></p>
+                        <p class="price-desc">Rendszeres, fenntartó takarításhoz</p>
+                        <ul>
+                            <li>✔ Portörlés</li>
+                            <li>✔ Porszívózás, felmosás</li>
+                            <li>✔ Konyha, fürdő alap tisztítása</li>
+                        </ul>
+                        <a href="#kapcsolat" class="btn btn-secondary">Érdekel</a>
+                    </div>
+                    <!-- Ár kártya 2 (kiemelt) -->
+                    <div class="card pricing-card featured">
+                        <span class="featured-badge">Legnépszerűbb</span>
+                        <h3>Prémium</h3>
+                        <p class="price">6.500 <span>Ft/óra</span></p>
+                        <p class="price-desc">Alaposabb, havi nagytakarításhoz</p>
+                        <ul>
+                            <li>✔ <strong>Alap csomag tartalma</strong></li>
+                            <li>✔ Ablaktisztítás</li>
+                            <li>✔ Sütő, mikró belső tisztítása</li>
+                            <li>✔ Csempe vízkőmentesítése</li>
+                        </ul>
+                        <a href="#kapcsolat" class="btn btn-primary">Kiválasztom</a>
+                    </div>
+                    <!-- Ár kártya 3 -->
+                    <div class="card pricing-card">
+                        <h3>Extra</h3>
+                        <p class="price">Egyedi <span>Ár</span></p>
+                        <p class="price-desc">Felújítás után vagy speciális igényekre</p>
+                        <ul>
+                            <li>✔ Mindenre kiterjedő tisztítás</li>
+                            <li>✔ Festék- és ragasztófoltok eltávolítása</li>
+                            <li>✔ Teljesen személyre szabott</li>
+                        </ul>
+                        <a href="#kapcsolat" class="btn btn-secondary">Ajánlatot Kérek</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Ajánlatkérés és Kapcsolat Szekció -->
+        <section id="kapcsolat" class="section bg-light">
+            <div class="container">
+                 <div class="text-center">
+                    <h2>Kérjen Ajánlatot!</h2>
+                    <p class="section-subtitle">Töltse ki az űrlapot, és hamarosan felveszem Önnel a kapcsolatot egy személyre szabott ajánlattal.</p>
+                </div>
+                <div class="contact-grid">
+                    <form id="quote-form" class="contact-form">
+                        <div class="form-group">
+                            <label for="name">Teljes Név</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">E-mail Cím</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                         <div class="form-group">
+                            <label for="phone">Telefonszám</label>
+                            <input type="tel" id="phone" name="phone" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="service">Szolgáltatás Típusa</label>
+                            <select id="service" name="service">
+                                <option>Lakás takarítás</option>
+                                <option>Irodatakarítás</option>
+                                <option>Nagytakarítás</option>
+                                <option>Felújítás utáni takarítás</option>
+                                <option>Egyéb</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Üzenet (méret, rendszeresség, stb.)</label>
+                            <textarea id="message" name="message" rows="4" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-full">Ajánlatkérés elküldése</button>
+                        <div id="form-message"></div>
+                    </form>
+                    <div class="contact-info">
+                        <h3>Elérhetőségeim</h3>
+                        <ul>
+                            <li>
+                                <div class="contact-icon">
+                                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path></svg>
+                                </div>
+                                <div>
+                                    <h4>Telefonszám</h4>
+                                    <p>+36 30 123 4567</p>
+                                </div>
+                            </li>
+                            <li>
+                                <div class="contact-icon">
+                                     <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path></svg>
+                                </div>
+                                <div>
+                                    <h4>E-mail</h4>
+                                    <p>info@ragyogo-otthon.hu</p>
+                                </div>
+                            </li>
+                            <li>
+                                <div class="contact-icon">
+                                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                                </div>
+                                <div>
+                                    <h4>Nyitvatartás</h4>
+                                    <p>Hétfő - Péntek: 8:00 - 18:00</p>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="container">
+            <p>&copy; 2024 Ragyogó Otthon. Minden jog fenntartva.</p>
+            <p class="footer-credit">Weboldal készítve szeretettel.</p>
+        </div>
+    </footer>
+
+    <!-- Egyedi szkriptek -->
+    <script src="js.js"></script>
+
+</body>
+</html>
+
